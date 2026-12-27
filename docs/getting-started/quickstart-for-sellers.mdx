@@ -89,6 +89,12 @@ Integrate the payment middleware into your application. You will need to provide
 
 * The Facilitator URL or facilitator client. For testing, use `https://x402.org/facilitator` which works on Base Sepolia and Solana devnet.
   * For mainnet setup, see [Running on Mainnet](#running-on-mainnet)
+
+  <Warning>
+    **In the reported `@x402/express` setup, the public testnet facilitator returned a `500`, not a `402`, for Base Mainnet.**
+
+    Using `https://x402.org/facilitator` with Base Mainnet (`eip155:8453`) surfaced the facilitator's `Route Configuration Errors` as an unhandled server error. Use a mainnet-compatible facilitator; see [Running on Mainnet](#running-on-mainnet).
+  </Warning>
 * The routes you want to protect.
 * Your receiving wallet address.
 
